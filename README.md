@@ -29,7 +29,7 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="./assets/tech-stack.svg" width="880" alt="Tech Stack" />
+  <img src="./assets/tech-stack.svg" width="900" alt="Tech Stack" />
 </div>
 
 <br/>
