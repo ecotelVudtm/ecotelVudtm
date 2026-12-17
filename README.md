@@ -28,32 +28,9 @@
 
 ### Tech Stack
 
-<table border="0" cellspacing="0" cellpadding="10" width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <p>Languages</p>
-      <img src="https://skillicons.dev/icons?i=js,ts,cs,java,cpp,py&theme=dark" alt="Languages" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <p>Frontend</p>
-      <img src="https://skillicons.dev/icons?i=react,tailwind,materialui,figma&theme=dark" alt="Frontend" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <p>Backend &amp; Databases</p>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend" />
-      <img src="./assets/icon-sqlserver.svg" width="48" height="48" alt="SQL Server" />
-      <img src="./assets/icon-odoo.svg" width="48" height="48" alt="Odoo" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <p>Cloud &amp; DevOps</p>
-      <img src="https://skillicons.dev/icons?i=linux,cloudflare&theme=dark" alt="Cloud and Linux" />
-      <img src="./assets/icon-digitalocean.svg" width="48" height="48" alt="DigitalOcean" />
-      <img src="./assets/icon-jira.svg" width="48" height="48" alt="Jira" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/tech-stack.svg" width="880" alt="Tech Stack" />
+</div>
 
 <br/>
 
@@ -82,18 +59,17 @@
 
 <br/>
 
-<table border="0" cellspacing="0" cellpadding="8" width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="420" alt="Di Tich So Admin Dashboard" />
-      <p>Di Tich So - 3D (GLB) coordinate handler, Virtual Tour and AR</p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="420" alt="Mathicard 2D Card Game" />
-      <p>Mathicard - 2D academic card game and gamification</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="740" alt="Di Tich So Admin Dashboard" />
+  <p>Di Tich So - 3D (GLB) coordinate handler, Virtual Tour and AR</p>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="740" alt="Mathicard 2D Card Game" />
+  <p>Mathicard - 2D academic card game and gamification</p>
+</div>
 
 <br/>
 
