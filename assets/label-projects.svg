@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 38" width="960" height="38" fill="none">
-  <rect width="960" height="38" fill="#0D1117"/>
-  <!-- Minimalist 2D cube/layers icon -->
-  <rect x="4" y="9" width="18" height="18" rx="4" fill="#1B2F23" stroke="#3FB950" stroke-width="1.4"/>
-  <rect x="9" y="14" width="8" height="8" rx="2" fill="#3FB950"/>
-  <text x="32" y="23" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="600">Dự án tiêu biểu</text>
-  <line x1="162" y1="19" x2="956" y2="19" stroke="#21262D" stroke-width="1"/>
-</svg>

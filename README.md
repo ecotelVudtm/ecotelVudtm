@@ -1,92 +1,122 @@
+<!-- Animated Waving Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14312a,100:2ea043&height=200&section=header&text=%C4%90%E1%BA%B7ng%20Th%C3%A1i%20Minh%20V%C5%A9&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Fullstack%20Developer%20%C2%B7%20Tech%20Lead%20%C2%B7%20System%20Architecture&descAlignY=62&descSize=15" width="100%" alt="Đặng Thái Minh Vũ" />
+</p>
+
+<!-- Live Vietnamese Typewriter -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&weight=500&size=19&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=640&lines=Bi%E1%BA%BFn+b%C3%A0i+to%C3%A1n+ph%E1%BB%A9c+t%E1%BA%A1p+th%C3%A0nh+h%E1%BB%87+th%E1%BB%91ng+tinh+g%E1%BB%8Dn;Clean+Architecture+%C2%B7+3D+Web+(GLB+%2F+AR)+%C2%B7+Virtual+Economy;Gi%E1%BA%A3i+3+Olympic+To%C3%A1n+h%E1%BB%8Dc+%C2%B7+Fullstack+%26+DevOps" alt="Typing SVG" />
+</p>
+
+<br/>
+
+<!-- Open 2-Column Intro with Floating 2D Vector Art -->
+<img align="right" width="320" src="./assets/dev-coding.gif" alt="Minimalist 2D Developer Illustration" />
+
+### Về bản thân
+
+- Kiến trúc & phát triển **Di Tích Số** — Web 3D (GLB), Virtual Tour & AR chuẩn Clean Architecture
+- Tác giả cốt lõi dự án **DODJONG** — Thiết kế và xây dựng trọn gói từ Frontend đến Backend
+- Kinh nghiệm **Tech Lead** Game 2D thẻ bài (**Mathicard**) & **Core Backend** hệ thống E-commerce
+- Làm chủ vòng đời phần mềm: Jira, Usecase / ERD, triển khai thực tế trên DigitalOcean & Cloudflare R2
+- Giải 3 Olympic Toán học · Sinh nhật 30/10
+
+<br clear="both"/>
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,cs,java,cpp,py,react,tailwind,materialui,figma&theme=dark" alt="Languages and Frontend" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,linux,cloudflare&theme=dark" alt="Backend and Cloud" />
+  <img src="./assets/icon-sqlserver.svg" width="48" height="48" alt="SQL Server" />
+  <img src="./assets/icon-odoo.svg" width="48" height="48" alt="Odoo" />
+  <img src="./assets/icon-digitalocean.svg" width="48" height="48" alt="DigitalOcean" />
+  <img src="./assets/icon-jira.svg" width="48" height="48" alt="Jira" />
+</p>
+
+<br/>
+
+---
+
+### Dự án tiêu biểu
+
 <div align="center">
-
-  <a href="https://github.com/ecotelVudtm">
-    <img src="./assets/hero-banner.gif" width="960" alt="Đặng Thái Minh Vũ — Fullstack Developer & Tech Lead" />
-  </a>
-
-  <br/><br/>
-
-  <img src="./assets/about-card.svg" width="960" alt="Về bản thân — Đặng Thái Minh Vũ" />
-
-  <br/><br/>
-
-  <img src="./assets/tech-stack.svg" width="960" alt="Công nghệ sử dụng" />
-
-  <br/><br/>
-
-  <img src="./assets/label-projects.svg" width="960" alt="Dự án tiêu biểu" />
-
-  <br/>
-
   <a href="https://dodjong-kohl.vercel.app/" target="_blank">
-    <img src="./assets/proj-dodjong.svg" width="960" alt="DODJONG — Cổng thông tin học thuật" />
+    <img src="https://github.com/user-attachments/assets/23aeff95-974a-47af-beea-976dc74b6d1e" width="840" alt="DODJONG — Cổng thông tin học thuật" />
   </a>
-  <br/>
-  <a href="https://dodjong-kohl.vercel.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/23aeff95-974a-47af-beea-976dc74b6d1e" width="960" alt="Dodjong Academic Portal" />
-  </a>
+  <p>DODJONG — Cổng thông tin học thuật & hệ sinh thái giáo dục (ReactJS · Tailwind · MUI v7 · Node/Express · MongoDB Atlas)</p>
 
-  <br/><br/>
-
-  <table border="0" cellspacing="0" cellpadding="6" width="960">
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <img src="./assets/proj-ditichso.svg" width="468" alt="Di Tích Số" />
-        <br/><br/>
-        <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="468" alt="Hệ thống quản trị Di Tích Số - 3D GLB & Hotspots" />
-      </td>
-      <td width="50%" align="center" valign="top">
-        <img src="./assets/proj-mathicard.svg" width="468" alt="Mathicard" />
-        <br/><br/>
-        <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="468" alt="Mathicard - Game 2D thẻ bài" />
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <img src="./assets/label-activity.svg" width="960" alt="Hoạt động GitHub" />
-
-  <br/>
-
-  <img src="./assets/github-snake-dark.svg" width="960" alt="Contribution Snake — ecotelVudtm" />
-
-  <br/><br/>
-
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=ecotelVudtm&show_icons=true&bg_color=161B22&title_color=F0F6FC&text_color=8B949E&icon_color=3FB950&border_color=262C36&hide_border=false&cache_seconds=86400&v=3" height="175" alt="ecotelVudtm GitHub Stats" />
-    &nbsp;&nbsp;
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ecotelVudtm&background=161B22&border=262C36&stroke=262C36&ring=3FB950&fire=3FB950&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" height="175" alt="ecotelVudtm GitHub Streak" />
-  </p>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ecotelVudtm&bg_color=161B22&color=8B949E&line=3FB950&point=58A6FF&area=true&area_color=2EA043&hide_border=false&border_color=262C36" width="960" alt="ecotelVudtm Contribution Activity Graph" />
-
-  <br/><br/>
-
-  <img src="./assets/label-connect.svg" width="960" alt="Kết nối" />
-
-  <br/>
-
-  <p align="center">
-    <a href="https://dodjong-kohl.vercel.app/" target="_blank">
-      <img src="./assets/btn-dodjong.svg" width="200" alt="DODJONG" />
-    </a>
-    &nbsp;
-    <a href="https://facebook.com/inhvangmu/" target="_blank">
-      <img src="./assets/btn-facebook.svg" width="200" alt="Facebook" />
-    </a>
-    &nbsp;
-    <a href="https://discord.com/users/dinhvangmu" target="_blank">
-      <img src="./assets/btn-discord.svg" width="200" alt="Discord" />
-    </a>
-    &nbsp;
-    <a href="https://zalo.me/0983275838" target="_blank">
-      <img src="./assets/btn-zalo.svg" width="200" alt="Zalo" />
-    </a>
-  </p>
-
-  <br/>
-
-  <img src="./assets/footer-minimal.gif" width="960" alt="Biến các bài toán phức tạp thành những hệ thống tinh gọn, bảo mật và hiệu năng." />
-
+  <details>
+    <summary>Chi tiết kiến trúc & giải pháp hệ thống</summary>
+    <br/>
+    <p align="left">
+      Xây dựng theo chuẩn Clean Architecture: tách biệt hoàn toàn logic nghiệp vụ (Use Cases) khỏi tầng dữ liệu (Mongoose), sử dụng MUI v7 Semantic Colors cho trang Admin và ReactJS + Tailwind CSS cho Client.
+    </p>
+    <ul align="left">
+      <li>Hệ sinh thái Kinh tế Ảo: Ví điện tử (Wallet) và thẻ VIP (Tier Cards) vận hành qua Database Transaction khép kín, đối soát sổ cái minh bạch để chặn Race Condition và Double-spending.</li>
+      <li>Quản lý Tài nguyên An toàn: Phân quyền động (Dynamic RBAC), xử lý triệt để các rủi ro bảo mật như IDOR và OTP Bombing.</li>
+    </ul>
+  </details>
 </div>
+
+<br/>
+
+<table border="0" cellspacing="0" cellpadding="8" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="420" alt="Hệ thống quản trị Di Tích Số - 3D GLB & Hotspots" />
+      <p>Di Tích Số — Trình xử lý tọa độ 3D (GLB), Virtual Tour & AR</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="420" alt="Mathicard - Game 2D thẻ bài" />
+      <p>Mathicard — Game 2D thẻ bài học thuật & Gamification (Tech Lead)</p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+---
+
+### Hoạt động GitHub
+
+<div align="center">
+  <img src="./assets/github-snake-dark.svg" width="880" alt="Contribution Snake — ecotelVudtm" />
+</div>
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ecotelVudtm&show_icons=true&bg_color=00000000&hide_border=true&title_color=3FB950&text_color=8B949E&icon_color=3FB950&cache_seconds=86400&v=4" height="170" alt="ecotelVudtm GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ecotelVudtm&background=00000000&hide_border=true&ring=3FB950&fire=3FB950&currStreakNum=3FB950&sideNums=8B949E&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" height="170" alt="ecotelVudtm GitHub Streak" />
+</p>
+
+<br/>
+
+---
+
+### Kết nối
+
+<p align="center">
+  <a href="https://dodjong-kohl.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/DODJONG-161B22?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="DODJONG" />
+  </a>
+  <a href="https://facebook.com/inhvangmu/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-161B22?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
+  </a>
+  <a href="https://discord.com/users/dinhvangmu" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-161B22?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
+  </a>
+  <a href="https://zalo.me/0983275838" target="_blank">
+    <img src="https://img.shields.io/badge/Zalo-161B22?style=for-the-badge&logo=zalo&logoColor=0068FF" alt="Zalo" />
+  </a>
+</p>
+
+<!-- Animated Waving Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14312a,100:2ea043&height=110&section=footer" width="100%" alt="Footer Wave" />
+</p>
