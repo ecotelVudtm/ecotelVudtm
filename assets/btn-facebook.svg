@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" width="210" height="48" fill="none">
+  <rect width="210" height="48" fill="#0D1117"/>
+  <rect x="1" y="1" width="208" height="46" rx="10" fill="#111A22" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1.2"/>
+  <circle cx="22" cy="24" r="4.5" fill="#3B82F6">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="21" fill="#60A5FA" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="0.9">FACEBOOK</text>
+  <text x="38" y="36" fill="#E6EDF3" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600">/inhvangmu</text>
+  <path d="M185 20 L191 20 L191 26 M191 20 L183 28" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

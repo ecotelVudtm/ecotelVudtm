@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" fill="none">
+  <defs>
+    <linearGradient id="dodBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111C24"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="dodEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="150" fill="#0D1117"/>
+  <rect x="1" y="1" width="958" height="148" rx="12" fill="url(#dodBg)" stroke="url(#dodEdge)" stroke-width="1.2"/>
+
+  <!-- Top Row: Title + Stack Chips + Live Pill -->
+  <circle cx="24" cy="28" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="33" fill="#E6EDF3" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">DODJONG — Academic Portal &amp; Virtual Economy</text>
+  <text x="38" y="51" fill="#8B949E" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11">Clean Architecture · ReactJS · Tailwind · MUI v7 (Semantic) · Node/Express · MongoDB Atlas</text>
+
+  <rect x="810" y="16" width="130" height="28" rx="14" fill="#0D2A21" stroke="#10B981" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="826" cy="30" r="3.5" fill="#34D399">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="836" y="34" fill="#34D399" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11" font-weight="700">LIVE PORTAL ↗</text>
+
+  <!-- 2-Column Architectural Blueprint Strip -->
+  <rect x="20" y="66" width="452" height="68" rx="8" fill="#0B1118" stroke="#1E352D" stroke-width="1"/>
+  <rect x="28" y="76" width="3" height="48" rx="1.5" fill="#10B981"/>
+  <text x="42" y="92" fill="#34D399" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">VIRTUAL ECONOMY ENGINE</text>
+  <text x="42" y="110" fill="#C9D1D9" font-family="'Segoe UI', sans-serif" font-size="12">Wallet &amp; VIP Tier Cards · Closed Database Transactions</text>
+  <text x="42" y="126" fill="#6E7681" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Ledger Audit · Zero Race Condition &amp; Double-Spending</text>
+
+  <rect x="488" y="66" width="452" height="68" rx="8" fill="#0B1118" stroke="#1E323D" stroke-width="1"/>
+  <rect x="496" y="76" width="3" height="48" rx="1.5" fill="#06B6D4"/>
+  <text x="510" y="92" fill="#22D3EE" font-family="'Cascadia Code', 'Consolas', monospace" font-size="11.5" font-weight="700">ZERO-TRUST RESOURCE LAYER</text>
+  <text x="510" y="110" fill="#C9D1D9" font-family="'Segoe UI', sans-serif" font-size="12">Dynamic RBAC · Decoupled UseCases vs Mongoose</text>
+  <text x="510" y="126" fill="#6E7681" font-family="'Cascadia Code', 'Consolas', monospace" font-size="10.5">Hardened against IDOR &amp; OTP Bombing</text>
+</svg>
