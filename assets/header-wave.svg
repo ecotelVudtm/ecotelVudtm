@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" width="900" height="175" fill="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#14312A"/>
+      <stop offset="100%" stop-color="#2EA043"/>
+    </linearGradient>
+    <linearGradient id="waveGradSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161B22" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#1E4B35" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gentle secondary wave behind -->
+  <path fill="url(#waveGradSoft)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,0 L900,0 L900,132 Q675,168 450,142 Q225,116 0,148 Z;
+              M0,0 L900,0 L900,146 Q675,120 450,148 Q225,172 0,134 Z;
+              M0,0 L900,0 L900,132 Q675,168 450,142 Q225,116 0,148 Z"/>
+  </path>
+
+  <!-- Primary calm wave -->
+  <path fill="url(#waveGrad)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,0 L900,0 L900,126 Q660,162 430,134 Q200,108 0,138 Z;
+              M0,0 L900,0 L900,138 Q660,108 430,138 Q200,166 0,124 Z;
+              M0,0 L900,0 L900,126 Q660,162 430,134 Q200,108 0,138 Z"/>
+  </path>
+
+  <!-- Times New Roman Serif Title & Subtitle (short hyphens only) -->
+  <text x="450" y="74" text-anchor="middle" fill="#FFFFFF" font-family="'Times New Roman', 'Noto Serif', Georgia, serif" font-size="38" font-weight="700" letter-spacing="0.4">
+    Đặng Thái Minh Vũ
+    <animate attributeName="opacity" values="0;1" dur="1.1s" fill="freeze"/>
+  </text>
+  <text x="450" y="106" text-anchor="middle" fill="#D1FAE5" font-family="'Times New Roman', 'Noto Serif', Georgia, serif" font-size="16" font-weight="400" letter-spacing="0.5">
+    Fullstack Developer - Tech Lead - System Architecture
+    <animate attributeName="opacity" values="0;0.92" dur="1.4s" fill="freeze"/>
+  </text>
+</svg>
