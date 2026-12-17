@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="960" height="256" fill="none">
+  <rect width="960" height="256" fill="#0D1117"/>
+  <rect x="1" y="1" width="958" height="254" rx="12" fill="#161B22" stroke="#262C36" stroke-width="1"/>
+
+  <text x="24" y="34" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700">Công nghệ sử dụng</text>
+  <text x="936" y="33" text-anchor="end" fill="#8B949E" font-family="'Segoe UI', sans-serif" font-size="12">Bền vững · Bảo mật · Dễ mở rộng</text>
+  <line x1="24" y1="48" x2="936" y2="48" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Row 1: Ngôn ngữ -->
+  <text x="24" y="81" fill="#8B949E" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600">Ngôn ngữ</text>
+  <g font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#E6EDF3">
+    <rect x="148" y="62" width="112" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="163" cy="77" r="4" fill="#3178C6"/><text x="174" y="81.5">TypeScript</text>
+
+    <rect x="270" y="62" width="112" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="285" cy="77" r="4" fill="#F7DF1E"/><text x="296" y="81.5">JavaScript</text>
+
+    <rect x="392" y="62" width="84" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="407" cy="77" r="4" fill="#68217A"/><text x="418" y="81.5">C#</text>
+
+    <rect x="486" y="62" width="88" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="501" cy="77" r="4" fill="#ED8B00"/><text x="512" y="81.5">Java</text>
+
+    <rect x="584" y="62" width="84" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="599" cy="77" r="4" fill="#00599C"/><text x="610" y="81.5">C++</text>
+
+    <rect x="678" y="62" width="102" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="693" cy="77" r="4" fill="#3776AB"/><text x="704" y="81.5">Python</text>
+  </g>
+
+  <!-- Row 2: Frontend -->
+  <text x="24" y="129" fill="#8B949E" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600">Frontend</text>
+  <g font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#E6EDF3">
+    <rect x="148" y="110" width="102" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="163" cy="125" r="4" fill="#61DAFB"/><text x="174" y="129.5">React</text>
+
+    <rect x="260" y="110" width="132" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="275" cy="125" r="4" fill="#38BDF8"/><text x="286" y="129.5">Tailwind CSS</text>
+
+    <rect x="402" y="110" width="132" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="417" cy="125" r="4" fill="#007FFF"/><text x="428" y="129.5">Material UI</text>
+
+    <rect x="544" y="110" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="559" cy="125" r="4" fill="#F24E1E"/><text x="570" y="129.5">Figma</text>
+  </g>
+
+  <!-- Row 3: Backend & DB -->
+  <text x="24" y="177" fill="#8B949E" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600">Backend &amp; DB</text>
+  <g font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#E6EDF3">
+    <rect x="148" y="158" width="108" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="163" cy="173" r="4" fill="#3FB950"/><text x="174" y="177.5">Node.js</text>
+
+    <rect x="266" y="158" width="122" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="281" cy="173" r="4" fill="#8B949E"/><text x="292" y="177.5">Express.js</text>
+
+    <rect x="398" y="158" width="118" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="413" cy="173" r="4" fill="#2EA043"/><text x="424" y="177.5">MongoDB</text>
+
+    <rect x="526" y="158" width="128" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="541" cy="173" r="4" fill="#F85149"/><text x="552" y="177.5">SQL Server</text>
+
+    <rect x="664" y="158" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="679" cy="173" r="4" fill="#A855F7"/><text x="690" y="177.5">Odoo</text>
+  </g>
+
+  <!-- Row 4: DevOps & Tools -->
+  <text x="24" y="225" fill="#8B949E" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="600">DevOps &amp; Tools</text>
+  <g font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#E6EDF3">
+    <rect x="148" y="206" width="134" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="163" cy="221" r="4" fill="#58A6FF"/><text x="174" y="225.5">DigitalOcean</text>
+
+    <rect x="292" y="206" width="140" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="307" cy="221" r="4" fill="#F38020"/><text x="318" y="225.5">Cloudflare R2</text>
+
+    <rect x="442" y="206" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="457" cy="221" r="4" fill="#D29922"/><text x="468" y="225.5">Linux</text>
+
+    <rect x="548" y="206" width="88" height="30" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="563" cy="221" r="4" fill="#0052CC"/><text x="574" y="225.5">Jira</text>
+  </g>
+</svg>

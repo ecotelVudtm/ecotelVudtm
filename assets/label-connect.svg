@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 38" width="960" height="38" fill="none">
+  <rect width="960" height="38" fill="#0D1117"/>
+  <!-- Minimalist 2D link/chat icon -->
+  <rect x="4" y="9" width="18" height="18" rx="4" fill="#2A2315" stroke="#D29922" stroke-width="1.4"/>
+  <circle cx="10.5" cy="18" r="2.2" fill="#D29922"/>
+  <circle cx="15.5" cy="18" r="2.2" fill="#D29922"/>
+  <text x="32" y="23" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="600">Kết nối</text>
+  <line x1="102" y1="19" x2="956" y2="19" stroke="#21262D" stroke-width="1"/>
+</svg>
