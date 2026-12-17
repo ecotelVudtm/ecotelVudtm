@@ -1,11 +1,11 @@
 <!-- Animated Serif Wave Header -->
 <p align="center">
-  <img src="./assets/header-wave.svg" width="100%" alt="Đặng Thái Minh Vũ" />
+  <img src="./assets/header-wave.svg" width="100%" alt="Dang Thai Minh Vu" />
 </p>
 
 <!-- Live Serif Typing Intro (Noto Serif) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif&weight=500&size=20&duration=3200&pause=1100&color=3FB950&center=true&vCenter=true&width=640&lines=Bi%E1%BA%BFn+c%C3%A1c+b%C3%A0i+to%C3%A1n+ph%E1%BB%A9c+t%E1%BA%A1p+th%C3%A0nh+h%E1%BB%87+th%E1%BB%91ng+tinh+g%E1%BB%8Dn;Clean+Architecture+-+3D+Web+(GLB+%2F+AR)+-+Virtual+Economy;Fullstack+Developer+-+Tech+Lead" alt="Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif&weight=500&size=20&duration=3200&pause=1100&color=3FB950&center=true&vCenter=true&width=640&lines=Turning+complex+problems+into+lean%2C+secure+systems;Clean+Architecture+-+3D+Web+(GLB+%2F+AR)+-+Virtual+Economy;Fullstack+Developer+-+Tech+Lead" alt="Typing Intro" />
 </p>
 
 <br/>
@@ -13,14 +13,14 @@
 <!-- Grounded Minimalist 2D Vector Coding GIF -->
 <img align="right" width="320" src="./assets/dev-coding.gif" alt="Developer Coding" />
 
-### Về bản thân
+### About Me
 
-- Phát triển Di Tích Số - Web 3D (GLB), Virtual Tour và AR theo chuẩn Clean Architecture
-- Xây dựng trọn gói dự án DODJONG từ Frontend đến Backend
-- Từng làm Tech Lead game thẻ bài 2D Mathicard và Core Backend cho E-commerce
-- Quản lý vòng đời sản phẩm với Jira, Usecase/ERD, DigitalOcean và Cloudflare R2
-- Giải 3 Olympic Toán học
-- Sinh nhật: 30/10
+- Architecting Di Tich So - 3D Web (GLB), Virtual Tour and AR following Clean Architecture
+- Core author of DODJONG - designed and built end-to-end from Frontend to Backend
+- Former Tech Lead for the 2D card game Mathicard and Core Backend for an E-commerce platform
+- Owning the full SDLC: Jira, Usecase/ERD design, and deployment on DigitalOcean and Cloudflare R2
+- 3rd Prize - Mathematical Olympiad
+- Birthday: October 30
 
 <br clear="both"/>
 
@@ -28,38 +28,54 @@
 
 ### Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,cs,java,cpp,py,react,tailwind,materialui,figma&theme=dark" alt="Languages and Frontend" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,linux,cloudflare&theme=dark" alt="Backend and Cloud" />
-  <img src="./assets/icon-sqlserver.svg" width="48" height="48" alt="SQL Server" />
-  <img src="./assets/icon-odoo.svg" width="48" height="48" alt="Odoo" />
-  <img src="./assets/icon-digitalocean.svg" width="48" height="48" alt="DigitalOcean" />
-  <img src="./assets/icon-jira.svg" width="48" height="48" alt="Jira" />
-</p>
+<table border="0" cellspacing="0" cellpadding="10" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p>Languages</p>
+      <img src="https://skillicons.dev/icons?i=js,ts,cs,java,cpp,py&theme=dark" alt="Languages" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p>Frontend</p>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,materialui,figma&theme=dark" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p>Backend &amp; Databases</p>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend" />
+      <img src="./assets/icon-sqlserver.svg" width="48" height="48" alt="SQL Server" />
+      <img src="./assets/icon-odoo.svg" width="48" height="48" alt="Odoo" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p>Cloud &amp; DevOps</p>
+      <img src="https://skillicons.dev/icons?i=linux,cloudflare&theme=dark" alt="Cloud and Linux" />
+      <img src="./assets/icon-digitalocean.svg" width="48" height="48" alt="DigitalOcean" />
+      <img src="./assets/icon-jira.svg" width="48" height="48" alt="Jira" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
 ---
 
-### Dự án tiêu biểu
+### Featured Projects
 
 <div align="center">
   <a href="https://dodjong-kohl.vercel.app/" target="_blank">
-    <img src="https://github.com/user-attachments/assets/23aeff95-974a-47af-beea-976dc74b6d1e" width="840" alt="DODJONG - Cổng thông tin học thuật" />
+    <img src="https://github.com/user-attachments/assets/23aeff95-974a-47af-beea-976dc74b6d1e" width="840" alt="DODJONG - Academic Portal" />
   </a>
-  <p>DODJONG - Cổng thông tin học thuật và hệ sinh thái giáo dục</p>
+  <p>DODJONG - Academic portal and comprehensive educational ecosystem</p>
 
   <details>
-    <summary>Chi tiết kiến trúc hệ thống</summary>
+    <summary>System architecture details</summary>
     <br/>
     <p align="left">
-      Xây dựng theo chuẩn Clean Architecture: tách biệt logic nghiệp vụ (Use Cases) khỏi tầng dữ liệu (Mongoose), sử dụng ReactJS + Tailwind CSS cho Client và MUI v7 Semantic Colors cho trang Admin trên nền Node.js/Express và MongoDB Atlas.
+      Built strictly around Clean Architecture: decoupling domain Use Cases from Mongoose persistence, pairing ReactJS + Tailwind CSS on the Client with MUI v7 Semantic Colors on the Admin portal over Node.js/Express and MongoDB Atlas.
     </p>
     <ul align="left">
-      <li>Kinh tế Ảo: Ví điện tử (Wallet) và thẻ VIP (Tier Cards) vận hành qua Database Transaction khép kín, đối soát sổ cái minh bạch để chặn Race Condition và Double-spending.</li>
-      <li>Quản lý Tài nguyên An toàn: Phân quyền động (Dynamic RBAC), xử lý các rủi ro bảo mật như IDOR và OTP Bombing.</li>
+      <li>Virtual Economy: Wallet and VIP Tier Cards secured by closed Database Transactions and ledger auditing to prevent Race Conditions and Double-spending.</li>
+      <li>Secure Resource Access: Dynamic RBAC authorization hardened against IDOR and OTP Bombing vulnerabilities.</li>
     </ul>
   </details>
 </div>
@@ -69,12 +85,12 @@
 <table border="0" cellspacing="0" cellpadding="8" width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="420" alt="Hệ thống quản trị Di Tích Số" />
-      <p>Di Tích Số - Trình xử lý tọa độ 3D (GLB), Virtual Tour và AR</p>
+      <img src="https://github.com/user-attachments/assets/9ac0d6d9-c4eb-40d9-87a9-58e27882b41e" width="420" alt="Di Tich So Admin Dashboard" />
+      <p>Di Tich So - 3D (GLB) coordinate handler, Virtual Tour and AR</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="420" alt="Mathicard - Game 2D thẻ bài" />
-      <p>Mathicard - Game 2D thẻ bài học thuật và Gamification</p>
+      <img src="https://github.com/user-attachments/assets/1a3a47ed-fc1a-4bfb-b4d3-800612025197" width="420" alt="Mathicard 2D Card Game" />
+      <p>Mathicard - 2D academic card game and gamification</p>
     </td>
   </tr>
 </table>
@@ -83,7 +99,7 @@
 
 ---
 
-### Hoạt động GitHub
+### GitHub Activity
 
 <div align="center">
   <img src="./assets/activity-wave.svg" width="840" alt="GitHub Activity Wave" />
@@ -92,7 +108,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ecotelVudtm&show_icons=true&bg_color=00000000&hide_border=true&title_color=3FB950&text_color=8B949E&icon_color=3FB950&cache_seconds=86400&v=5" height="170" alt="ecotelVudtm GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ecotelVudtm&show_icons=true&bg_color=00000000&hide_border=true&title_color=3FB950&text_color=8B949E&icon_color=3FB950&cache_seconds=86400&v=6" height="170" alt="ecotelVudtm GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ecotelVudtm&background=00000000&hide_border=true&ring=3FB950&fire=3FB950&currStreakNum=3FB950&sideNums=8B949E&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" height="170" alt="ecotelVudtm GitHub Streak" />
 </p>
 
@@ -100,7 +116,7 @@
 
 ---
 
-### Kết nối
+### Connect
 
 <p align="center">
   <img src="./assets/coffee-code.gif" width="84" alt="Coffee and Code" />
