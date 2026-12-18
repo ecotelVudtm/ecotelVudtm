@@ -10,8 +10,8 @@
 
 <br/>
 
-<!-- Minimalist 2D Vector Coding Illustration -->
-<img align="right" width="320" src="./assets/dev-coding.png" alt="Developer Coding" />
+<!-- Minimalist Animated 2D Vector Coding Illustration -->
+<img align="right" width="340" src="./assets/dev-coding.svg" alt="Developer Coding" />
 
 ### About Me
 
