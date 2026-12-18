@@ -10,8 +10,8 @@
 
 <br/>
 
-<!-- Grounded Minimalist 2D Vector Coding GIF -->
-<img align="right" width="320" src="./assets/dev-coding.gif" alt="Developer Coding" />
+<!-- Minimalist 2D Vector Coding Illustration -->
+<img align="right" width="320" src="./assets/dev-coding.png" alt="Developer Coding" />
 
 ### About Me
 
