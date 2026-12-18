@@ -11,7 +11,7 @@
 <br/>
 
 <!-- Minimalist Animated 2D Vector Coding Illustration -->
-<img align="right" width="340" src="./assets/dev-coding.svg" alt="Developer Coding" />
+<img align="right" width="330" src="./assets/dev-coding.png" alt="Developer Coding" />
 
 ### About Me
 
